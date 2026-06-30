@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR5d0008/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5d0008/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 太上長文大洞靈寶幽玄上品妙經
+  date: '2015-08-29 00:59:09.034879'
+  source:
+    repository: kanripo
+    path: KR5d0008
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5d0008_000-ZTDZ.yaml, hash: 'sha256:6fe004671b2fefde9edc8d38da970322413e0067e2423218993c15b53276c70b'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5d0008_000-ZTDZ.markers.yaml, hash: 'sha256:de20cff34abb674d6f4e11b478b76e6d7b2cc87d0831ea201985e3dc48093d58'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5d0008_SJB_000-200001a
+    span:
+    - body
+    - 0
+    - 3389
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:ec41fdaa102284da5f16a146c52a022002e70966a296e4edca4190c066f9627e
